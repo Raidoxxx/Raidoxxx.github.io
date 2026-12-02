@@ -11,6 +11,7 @@ const SKILLS = [
 ];
 
 const TIMELINE = [
+  ['exp_talklink', null],
   ['exp_1', null],
   ['exp_2', '2025'],
   ['exp_3', '2022 — 2026'],
